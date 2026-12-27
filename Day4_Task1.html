@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* *{
+            padding: 0;
+            margin: 0;
+        } */
+        #box{
+            width: 150px;
+            height: 150px;
+            background-color: rgb(102, 98, 98);
+        }
+        #box1{
+            width: 150px;
+            height: 150px;
+            background-color: black;
+            border-radius:  50px;
+            animation-name: a;
+            animation-iteration-count: 3;
+            animation-duration: 3s;
+            /* TRANSLATE PROPERTY  */
+
+            /* transform: translateX(50px); */
+            /* transform: translateY(50px); */
+            /* transform: translateZ(50px); */
+            /* transform: translate(50px,50px); */
+            /* transform: translate3d(40px, 20px, 80px); */
+
+            /* SCALE PROPERTY  */
+            /* transform: scaleX(1.2); */
+            /* transform: scaleY(0.8); */
+            /* transform: scale(1.2,0.8); */
+        }
+         /* #box1:hover{
+             transform: scale(1.2,1.2);
+             transform: rotateX(20deg);
+             transform: rotateY(20deg);
+             transform: rotateZ(50deg);
+             transform: rotate3d(20deg);
+        } */
+        @keyframes a {
+            0%{
+                position: relative;
+                left: 0;
+                transform: rotateZ(0deg);
+            }
+            50%{
+                position: relative;
+                left: 50px;
+                transform: rotateZ(30deg);
+            }
+            75%{
+                position: relative;
+                left: 75px;
+                transform: rotateZ(-30deg);
+            }
+            100%{
+                position: relative;
+                left: 100px;
+                transform: rotateZ(360deg);
+            }
+        }
+
+        #shape1{
+            width: 100px;
+            height: 100px;
+            background-color: black;
+            transition: transform 2s ease-in,margin 1s;
+            transition-delay: 2s;
+            float: right;
+        }
+        #shape1:hover{
+            margin-top: 40px;
+            width: 100px;
+            height: 100px;
+            /* transform: rotateZ(1deg); */
+        }
+    </style>
+</head>
+<body>
+    <div id="shape1"></div>
+    <div id="shape1"></div>
+    <div id="shape1"></div>
+    <div id="shape1"></div>
+    <div id="shape1"></div>
+    <!-- <div id="box"></div> -->
+    <!-- <div id="box1"></div> -->
+</body>
+</html>

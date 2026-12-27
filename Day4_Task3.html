@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        nav ul{
+            list-style-type: none;
+            display: flex;
+            justify-content: space-evenly;
+        }
+
+        nav ul li ul{
+            
+            display: none;
+        }
+        nav ul li:hover > ul{
+            margin: 10px;
+            display: block;
+        }
+    </style>
+</head>
+
+<body>
+    <nav>
+        <ul>
+            <li>Home</li>
+            <li>About</li>
+            <li>Project
+                <ul>
+                    <li>E-commerce Website</li>
+                    <li>Job portal Website</li>
+                    <li>Scholora - Scholarship Guideness</li>
+                </ul>
+            </li>
+            <li>Skills</li>
+            <li>Certification</li>
+            <li>Contact</li>
+        </ul>
+    </nav>
+
+    
+</body>
+
+</html>
